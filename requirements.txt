@@ -1,0 +1,6 @@
+streamlit
+google-genai    # the python package for GenAI client (install per Google docs)
+Pillow
+python-dotenv
+pandas 
+openpyxl
